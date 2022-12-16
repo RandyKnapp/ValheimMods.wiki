@@ -1,3 +1,3 @@
 Welcome to the ValheimMods wiki!
 
-Information about EpicLoot: [[EpicLoot]]
+Information about EpicLoot: [[What is Epic Loot?]]
