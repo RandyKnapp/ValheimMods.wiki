@@ -3,7 +3,7 @@ Epic loot is overhaul mod that adds enchanted weapons, tools and armor ranging i
 ![image](https://user-images.githubusercontent.com/110222875/207970751-19f5dcf6-dc7b-4571-b817-93a91ec3c06c.png)
 
 There are a few ways to obtain enchanted items.
- 1. You can obtain enchanted loot from killing mobs. (depending on your server settings can be very rare)
+ 1. You can obtain enchanted loot from killing mobs. (depending on your server settings this can be very rare)
  2. Bosses will drop enchanted loot at a higher rate.
  3. Crafting one in the forge if you built the augmenter.
  4. Purchasing an one from the Trader.
