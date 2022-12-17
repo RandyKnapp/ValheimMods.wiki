@@ -1,4 +1,4 @@
-# RandyKnapps Valheim Mods
+# Valheim Mods
 
 ## [[Epic Loot | What is Epic Loot?]]
 * ### Compendium
