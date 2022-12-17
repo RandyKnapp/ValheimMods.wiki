@@ -5,3 +5,7 @@
   * [[Magic Effects]]
   * [[Using the Enchanter]]
   * [[What is Adventure mode?]]
+
+## [[Equipment and Quick Slots|EAQS]]
+
+## [[Project Auga|Project Auga]]
