@@ -1,8 +1,7 @@
-This is an example of a Custom Side Bar.
+# RandyKnapps Valheim Mods
 
-Can I have Hierarchy?
-
-Level 1
-* Level 2
-  * Level 3
-    * Level 4
+## [[Epic Loot | What is Epic Loot?]]
+* ### Compendium
+  * [[Magic Effects]]
+  * [[Using the Enchanter]]
+  * [[What is Adventure mode?]]
