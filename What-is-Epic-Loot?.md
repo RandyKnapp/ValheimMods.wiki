@@ -17,3 +17,5 @@ Epic Loot also adds an Adventure Mode (on by default)
 ![image](https://user-images.githubusercontent.com/110222875/207971880-4ce02022-8e11-4aa4-b4ff-916401ac8a31.png)
 
 More info on Adventure mode can be found Here [[What is Adventure Mode?]]
+
+More info on Enchanting can be found here [[Using the Enchanter]]
