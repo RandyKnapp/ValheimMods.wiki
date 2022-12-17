@@ -1,5 +1,7 @@
 Epic loot is overhaul mod that adds enchanted weapons, tools and armor ranging in rarity to Valheim.
 
+(All screenshots were taken with the UI mod Auga, by RandyKnapp)
+
 ![image](https://user-images.githubusercontent.com/110222875/207970751-19f5dcf6-dc7b-4571-b817-93a91ec3c06c.png)
 
 There are a few ways to obtain enchanted items.
