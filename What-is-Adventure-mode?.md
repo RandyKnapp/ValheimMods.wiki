@@ -1,4 +1,4 @@
-Adventure mode is a feature from Epic Loot that adds a new trader window.
+Adventure mode is a feature from Epic Loot that adds a new trader window. (All screenshots were taken with the UI mod Auga, by RandyKnapp)
 
 ![Trader window](https://user-images.githubusercontent.com/110222875/207977161-9303c0ec-bb85-40ab-9129-6c1fb97c951f.png)
 
