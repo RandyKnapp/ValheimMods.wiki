@@ -50,7 +50,7 @@ To craft enchanted armor you need 1 Runestones, 5 Dust, 5 Reagent
 
 ![image](https://user-images.githubusercontent.com/110222875/208004339-ffda9fed-d53b-49ee-892c-9fb3f43fe1ff.png)
 
- Once you have your enchanted item if there is a stat you do not want you can change it in the augment tab with the materials of the same rarity.
+ Once you have your enchanted item if there is a enchantment you do not want you can change it in the augment tab with the materials of the same rarity.
 
 Select the item you want to augment, select the enchantment you want to change, then select Augment.
 
