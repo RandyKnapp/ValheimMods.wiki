@@ -8,8 +8,8 @@ There are a few ways to obtain enchanted items.
  1. You can obtain enchanted loot from killing mobs. (depending on your server settings this can be very rare)
  2. Bosses will drop enchanted loot at a higher rate.
  3. Crafting one in the forge if you built the Enchanter.
- 4. Purchasing from the Traders Secret Stash.
- 5. Purchasing a treasure map at the Trader. 
+ 4. Purchasing from the Traders [Secret Stash](https://github.com/RandyKnapp/ValheimMods/wiki/What-is-Adventure-mode%3F).
+ 5. Purchasing a [treasure map](https://github.com/RandyKnapp/ValheimMods/wiki/What-is-Adventure-mode%3F) at the Trader. 
 
 Epic Loot also adds an Adventure Mode (on by default) 
  Adventure mode gives the player a new window at the trader to accept bounty quests, purchase treasure maps, gamble your hard earned coin, and buy crafting materials for enchanting.
