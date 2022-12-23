@@ -4,16 +4,89 @@ In Epic Loot v0.9.3 we've added a new system to allow users to patch individual 
 
 Our hope is that mod and modpack authors can use this system to simply and easily create amazing custom content and configurations for Epic Loot without as much hassle.
 
+As of 0.9.3, the current list of built-in config files is:
+* abilities.json
+* adventuredata.json
+* enchantcosts.json
+* iteminfo.json
+* itemnames.json
+* legendaries.json
+* loottables.json
+* magiceffects.json
+* recipes.json
+* translations.json
+
+Any of these files can be patched by the patching system.
+
 ## Add Patch Files
 
-All Epic Loot config patches live in "patch files", which are json files. All these files must be placed in a folder called "patches" that is in the same folder as the EpicLoot.dll file.
+All Epic Loot config patches live in "patch files", which are json files placed in a folder called "patches" that is in the same folder as the EpicLoot.dll file.
 
-![image](https://user-images.githubusercontent.com/3331569/209408399-af18f0ba-d58d-4862-9f71-315461209b28.png)
+![image](https://user-images.githubusercontent.com/3331569/209408722-84106397-43cf-4b37-b494-e22f8bc50f9d.png)
 
-### Patch Folders
+### Patch Folder Structure
 
 Within the "patches" folder, there can be any number of sub-folders and it is recommended that your patch files are put in folders with distinct and unique names related to the author or modpack that created them. For example, if Epic Loot were to release a set of optional patches that changed the loottables just for Meadows creatures, we might install those patch files in folder structure something like: `<Epic Loot Directory>\patches\randyknapp\meadowsoverhaul`. That way, if we release a similar set of patches for a different biome, we could install the new patches in a folder of a different name, but within the `randyknapp` folder.
 
+### Patch File Names
+
+There are two ways to name your patch files:
+1. Name them the exact same name as the file that you want to patch
+1. Name them whatever you want, and specify which config file they patch within the file itself
+
+The easiest option is #1. Creating a file called `loottables.json` or `adventuredata.json` in your patch folder will set it up so that all patches in those files will automatically be applied to their respective config files.
+
+However, if you want to name your patch files easy to understand or memorable names for organizational purposes that is fine. Inside the file you'll be able to specify which config file the patches are targeting.
+
 ## Setup Patch File
 
+Each patch file is a json file, and therefor must be edited with a text editor. If you don't already have an IDE for modding (like Visual Studio, Rider, or VS Code), I recommend Sublime Text or Notepad++ for editing json files.
+
+> Epic Loot's json files are technically cjson, which is an extension of json that allows C++ style comments. Some text editors do not like that when doing syntax highlighting for json files and we're sorry about that.
+
+As a json file, the main part of the file must be an object. And the main object type for our patch files is the PatchFile class (see [FilePatching.cs](https://github.com/RandyKnapp/ValheimMods/blob/main/EpicLoot/Patching/FilePatching.cs)).
+
+Here is an example of a patch file (without any patches yet) with all the fields filled in:
+
+    {
+      "TargetFile": "adventuredata.json", 
+      "Author": "RandyKnapp",
+      "Priority": 500,
+      "RequireAll": true, 
+      "Patches": []
+    }
+
+### TargetFile (string)
+If your file is not named exactly the same as one of the base config files, this field is required. If your file _is_ named the same as one of the base config files and you specify a _different_ config file in this field, the patch will use the one specified in the TargetFile field, but it will spit out a warning at you.
+
+The value of this field will be used as the default value for the TargetFile field of each patch (see next section) if it is not specified.
+
+### Author (string)
+Purely for documentation purpose, this field can be any string that identifies the individual or team that published the patch.
+
+### Priority (int)
+This Priority field indicates the order in which patches will be executed. It must be a positive integer between 0 and 1000 (inclusive). 1000 is the highest priority and will be applied first, 0 is the lowest and will be applied last.
+
+The value of this field is used as the default value for the Priority field of each patch if it is not specified. The default value for this field if unspecified is `500`.
+
+### RequireAll (bool)
+The RequireAll field is a boolean (true/false) field indicating if all the patches in this file are "required". A "required" patch means that if the patch's JsonPath (see the Setup Patches section) does not select any json tokens from the base config file, an error will be thrown. Sometimes it is valuable if you are optionally patching someone else's patches that may or may not be loaded by the player to have it simply ignore failed patches if the item they are trying to patch doesn't exist.
+
+If set to true, all patches will have their Required field overwritten to true. If set to false, each patch can set its own Required field (which defaults to false if not provided). The default value of RequireAll if unspecified is `false`.
+
+### Patches (array of Patch objects)
+This array holds all the patches that you want to apply. It will be a comma separated list of objects, each containing the patch data.
+
+    "Patches": [
+      {
+        // patch data...
+      },
+      {
+        // patch data...
+      }
+    ]
+
 ## Setup Patches
+
+Now that you've set up the file properties, you can go about creating any number of patches. Each patch has several fields which will be explained in detail below. Most fields are optional and will be set to the default values if you omit them in your patch file.
+
