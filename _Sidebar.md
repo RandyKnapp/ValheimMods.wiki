@@ -7,7 +7,7 @@
   * [[What is Adventure mode?]]
 * ### Configuration
   * [[BepInEx Configuration|EpicLoot Config]]
-  * [[]]
+  * [[Config Patching (0.9.3 or newer)|Config Patching]]
 
 ## [[Equipment and Quick Slots|EAQS]]
 
