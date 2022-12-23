@@ -7,6 +7,7 @@
   * [[What is Adventure mode?]]
 * ### Configuration
   * [[BepInEx Configuration|EpicLoot Config]]
+  * [[]]
 
 ## [[Equipment and Quick Slots|EAQS]]
 
