@@ -150,7 +150,7 @@ The Action field can be set to one of the following values, and each one does so
                      Must be specified: Value
     
     AppendAll      Append the provided array value to the end of the selected array.
-                     Must be specified: Value[]
+                     Must be specified: Value (must be an array)
     
     InsertBefore   Insert the provided value into the array containing the selected token, before the token.
                      Must be specified: Value
@@ -164,7 +164,7 @@ The Action field can be set to one of the following values, and each one does so
 This optional field specifies the name of the property when patching using the Add action from above. It is only needed when the patch is using the Add action.
 
 ### Value (any valid json)
-The Value field of the patch can contain any valid json value you want. The entirety of this value will be added, used to overwrite, inserted, or appended to the token(s) selected by this patch's Path. When using ArrayAll, Value should be an Array[].
+The Value field of the patch can contain any valid json value you want. The entirety of this value will be added, used to overwrite, inserted, or appended to the token(s) selected by this patch's Path. When using AppendAll, Value must be an Array ("Value" : []).
 
 ## Happy patching!
 If you have any questions, please join the RandyKnapp Modding Discord and ask: [RandyKnapp's Mod Community](https://discord.gg/randyknappmods)
