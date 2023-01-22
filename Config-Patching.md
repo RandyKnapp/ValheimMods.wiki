@@ -1,10 +1,10 @@
 ## What is this?
 
-In Epic Loot v0.9.3 we've added a new system to allow users to patch individual parts of the config files. This eliminates the need to overwrite files entirely for your particular mod as well as creates an easily distributable way to add things to Epic Loot without having to re-do them every time the base config files change.
+In Epic Loot v0.9.3 we added a new system to allow users to patch individual parts of the config files. This eliminates the need to overwrite files entirely for your particular mod as well as creates an easily distributable way to add things to Epic Loot without having to re-do them every time the base config files change.
 
 Our hope is that mod and modpack authors can use this system to simply and easily create amazing custom content and configurations for Epic Loot without as much hassle.
 
-As of 0.9.3, the current list of built-in config files is:
+As of 0.9.8, the current list of built-in config files is:
 * abilities.json
 * adventuredata.json
 * enchantcosts.json
@@ -13,6 +13,7 @@ As of 0.9.3, the current list of built-in config files is:
 * legendaries.json
 * loottables.json
 * magiceffects.json
+* materialconversions.json
 * recipes.json
 * translations.json
 
@@ -20,13 +21,14 @@ Any of these files can be patched by the patching system.
 
 ## Add Patch Files
 
-All Epic Loot config patches live in "patch files", which are json files placed in a folder called "patches" that is in the same folder as the EpicLoot.dll file.
+All Epic Loot config patches live in "patch files", which are json files placed in a special config folder located at Valheim\BepInEx\config\EpicLoot\patches
 
-![image](https://user-images.githubusercontent.com/3331569/209408722-84106397-43cf-4b37-b494-e22f8bc50f9d.png)
+![Screenshot 2023-01-22 061059](https://user-images.githubusercontent.com/3331569/213920346-62d125ae-fd38-4efc-886f-68c286ef52a4.png)
+![image](https://user-images.githubusercontent.com/3331569/213920363-dbf24991-9ba3-4d0c-9539-7678495dc916.png)
 
 ### Patch Folder Structure
 
-Within the "patches" folder, there can be any number of sub-folders and it is recommended that your patch files are put in folders with distinct and unique names related to the author or modpack that created them. For example, if Epic Loot were to release a set of optional patches that changed the loottables just for Meadows creatures, we might install those patch files in folder structure something like: `<Epic Loot Directory>\patches\randyknapp\meadowsoverhaul`. That way, if we release a similar set of patches for a different biome, we could install the new patches in a folder of a different name, but within the `randyknapp` folder.
+Within the "patches" folder, there can be any number of sub-folders and it is recommended that your patch files are put in folders with distinct and unique names related to the author or modpack that created them. For example, if Epic Loot were to release a set of optional patches that changed the loottables just for Meadows creatures, we might install those patch files in folder structure something like: `<BepInEx Config Directory>\EpicLoot\patches\randyknapp\meadowsoverhaul`. That way, if we release a similar set of patches for a different biome, we could install the new patches in a folder of a different name, but within the `randyknapp` folder.
 
 ### Patch File Names
 
