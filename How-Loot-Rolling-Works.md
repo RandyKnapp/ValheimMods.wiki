@@ -117,11 +117,11 @@ If we look higher up in the `loottables.json` file, we'll find this table under 
 ```
 This tells us that **Tier1Everything** will roll from the following Items (which happen to also be Item Sets).
 
-A roll against the table above will be performed to determine WHICH ItemSet to roll below.  Here, each "Item" has no Weight specified, and thus each has a Weight of 1, or 1 Ticket.
+A roll against the table above will be performed to determine WHICH ItemSet to roll below.   You'll also note that Weight is not listed. In cases where Weight is NOT listed, Weight will = 1 as a default value.  So, all of the items listed above are eligible to be picked in the drawing, and because Weight isn't specified, they each hold 1 ticket (said differently, have a Weight of 1).
 
 Once this roll is performed, then it will roll the next loot table's set of items.
 
-In our example, **Tier1Armor** is rolled.
+In our example, **Tier1Armor** is rolled.  So now we know we are rolling a **Rare Tier1Armor**
 
 ```
     {
@@ -135,9 +135,9 @@ In our example, **Tier1Armor** is rolled.
     },
 ```
 
-At this point, we are starting to see actual Prefab names of items.  You'll also note that Weight is not listed. In cases where Weight is NOT listed, Weight will = 1 as a default value.  So, all of the items listed above are eligible to be picked in the drawing, and because Weight isn't specified, they each hold 1 ticket (said differently, have a Weight of 1).
+At this point, we are starting to see actual Prefab names of items.  You'll also note, again, that Weight is not listed, giving each of these a weight of 1.
 
-Because we ALREADY know what the Rarity of the item is going to be from the previous roll, the **Rarity** table listed here is NOT used.  However, if the previous Roll did NOT have a rarity table, then that roll would be delayed until it rolled an item that DID have a rarity table.
+Because we ALREADY know what the Rarity of the item is going to be from the earlier rarity roll, the **Rarity** table listed here is NOT used.  However, if the previous Roll did NOT have a rarity table, then that roll would be delayed until it rolled an item that DID have a rarity table.
 
 So all the tickets for the items above are put into the barrel, and we get **HelmetLeather**!
 
