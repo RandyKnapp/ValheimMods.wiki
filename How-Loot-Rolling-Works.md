@@ -5,7 +5,7 @@ One of the most common questions we get on Discord is how the loot rolling and i
 ## Weight
 Before we dive in, let's first talk about WEIGHT.  In many areas of EpicLoot configs, there is a weight value that is assigned.  If all weights, in a given roll add up to 100, you can very easily think of it as a percentage.  However, that's not always the case, and in fact, weight is a little bit different.
 
-But to explain weight, I like to think of it as a Raffle Drawing.  Every person has a 1-n number of tickets.  All tickets are put into a barrel, rolled, and 1 is randomly picked.
+But to explain weight, I like to think of it as a Raffle Drawing.  Every person has a number of tickets.  All tickets are put into a barrel, rolled, and 1 is randomly picked.
 
 So, let's say we have 3 people holding tickets:
 
