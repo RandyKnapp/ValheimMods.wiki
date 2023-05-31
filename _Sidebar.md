@@ -5,6 +5,7 @@
   * [[Magic Effects]]
   * [[Using the Enchanter]]
   * [[What is Adventure mode?]]
+  * [[How Loot Rolling Works]]
 * ### Configuration
   * [[BepInEx Configuration|EpicLoot Config]]
   * [[Config Patching|Config Patching]]
