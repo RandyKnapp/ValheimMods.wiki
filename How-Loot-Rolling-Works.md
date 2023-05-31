@@ -1,6 +1,6 @@
 # How Loot Rolling Works
 
-One of the most common questions we get on Discord is how the loot rolling and item drops work in Epic Loot, and how to read the configuration JSON's that configure it.  In fact, so much so that we have finally put together a wiki to fully explain, in hopefully a manner that is easily understood.
+One of the most common questions we get on Discord is how the loot rolling and item drops work in Epic Loot, and how to read the configuration JSON's that configure it.  In fact, so much so that we have finally put together a wiki to fully explain, hopefully in a manner that is easily understood.
 
 ## Weight
 Before we dive in, let's first talk about WEIGHT.  In many areas of EpicLoot configs, there is a weight value that is assigned.  If all weights, in a given roll add up to 100, you can very easily think of it as a percentage.  However, that's not always the case, and in fact, weight is a little bit different.
