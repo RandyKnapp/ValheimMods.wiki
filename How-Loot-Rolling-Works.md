@@ -115,19 +115,15 @@ If we look higher up in the `loottables.json` file, we'll find this table under 
       ]
     },
 ```
+This tells us that **Tier1Everything** will roll from the following Items (which happen to also be Item Sets).
 
-This tells us that **Tier1Everything** will roll from the following Items (which happen to also be Item Sets).  These are defined below:
+A roll against the table above will be performed to determine WHICH ItemSet to roll below.  Here, each "Item" has no Weight specified, and thus each has a Weight of 1, or 1 Ticket.
+
+Once this roll is performed, then it will roll the next loot table's set of items.
+
+In our example, **Tier1Armor** is rolled.
 
 ```
-    {
-      "Name": "Tier1Weapons",
-      "Loot": [
-        { "Item": "AxeFlint",   "Rarity": [ 94, 3, 2, 1 ] },
-        { "Item": "SpearFlint", "Rarity": [ 94, 3, 2, 1 ] },
-        { "Item": "KnifeFlint", "Rarity": [ 94, 3, 2, 1 ] },
-        { "Item": "Bow",        "Rarity": [ 94, 3, 2, 1 ] }
-      ]
-    },
     {
       "Name": "Tier1Armor",
       "Loot": [
@@ -135,18 +131,6 @@ This tells us that **Tier1Everything** will roll from the following Items (which
         { "Item": "ArmorLeatherChest", "Rarity": [ 94, 3, 2, 1 ] },
         { "Item": "HelmetLeather",     "Rarity": [ 94, 3, 2, 1 ] },
         { "Item": "CapeDeerHide",      "Rarity": [ 94, 3, 2, 1 ] }
-      ]
-    },
-    {
-      "Name": "Tier1Tools",
-      "Loot": [
-        { "Item": "PickaxeAntler", "Rarity": [ 94, 3, 2, 1 ] }
-      ]
-    },
-    {
-      "Name": "Tier1Shields",
-      "Loot": [
-        { "Item": "ShieldBoneTower", "Rarity": [ 94, 3, 2, 1 ] }
       ]
     },
 ```
