@@ -137,7 +137,7 @@ In our example, **Tier1Armor** is rolled.  So now we know we are rolling a **Rar
 
 At this point, we are starting to see actual Prefab names of items.  You'll also note, again, that Weight is not listed, giving each of these a weight of 1.
 
-Because we ALREADY know what the Rarity of the item is going to be from the earlier rarity roll, the **Rarity** table listed here is NOT used.  However, if none of the previous Item Rolls had a rarity table associated with it, then that roll would be delayed until it rolled an item that DID have a rarity table.
+Because we ALREADY know what the Rarity of the item is going to be from the earlier rarity roll, the **Rarity** table listed here is NOT used.  However, if none of the previous winning Item Rolls had a rarity table associated with it, then that roll would be delayed until it rolled an item that DID have a rarity table.
 
 So all the tickets for the items above are put into the barrel, and we get **HelmetLeather**!
 
