@@ -1,4 +1,4 @@
-> _As of EpicLoot 0.9.18, we have fully implemented the new Enchanting Table, which going forward will be the replacement for the legacy crafting station attachments that added functionality to the Forge and Workbench crafting menus._
+> _As of EpicLoot 0.9.16, we have fully implemented the new Enchanting Table, which going forward will be the replacement for the legacy crafting station attachments that added functionality to the Forge and Workbench crafting menus._
 
 # The Enchanting Table
 ![image](https://github.com/RandyKnapp/ValheimMods/assets/1264136/78e06c35-74eb-410b-bcbe-037674f5665c)
