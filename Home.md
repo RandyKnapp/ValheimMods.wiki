@@ -4,6 +4,6 @@ Information about EpicLoot: [[What is Epic Loot?]]
 
 Information about Adventuremode: [[What is Adventure mode?]]
 
-Information about Enchanting: [[Using the Enchanter]]
+Information about Enchanting: [[Introducing The Enchanting Table]]
 
 Information on Magic Effects: [[Magic Effects]]
