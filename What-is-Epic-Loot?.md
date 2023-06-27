@@ -12,10 +12,10 @@ There are a few ways to obtain enchanted items.
  5. Purchasing a [Treasure Map](https://github.com/RandyKnapp/ValheimMods/wiki/What-is-Adventure-mode%3F) at the Trader. 
 
 Epic Loot also adds an Adventure Mode (on by default) 
- Adventure mode gives the player a new window at the trader to accept bounty quests, purchase treasure maps, gamble your hard earned coin, and buy crafting materials for enchanting.
+ Adventure mode gives the player a new window at **the Trader** to accept bounty quests, purchase treasure maps, gamble your hard-earned coin, and buy crafting materials for enchanting.
 
 ![image](https://user-images.githubusercontent.com/110222875/207971880-4ce02022-8e11-4aa4-b4ff-916401ac8a31.png)
 
-More info on Adventure mode can be found Here [[What is Adventure Mode?]]
+More info on Adventure Mode can be found Here [[What is Adventure Mode?]]
 
 More info on Enchanting can be found here [[Using the Enchanter]]
